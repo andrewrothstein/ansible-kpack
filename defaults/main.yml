@@ -1,6 +1,6 @@
 ---
 # defaults file for kpack
-kpack_ver: 0.13.1
+kpack_ver: 0.17.2
 kpack_install_dir: /usr/local/bin
 kpack_arch_map:
   aarch64: arm64
@@ -52,3 +52,25 @@ kpack_checksums:
     linux-arm64: sha256:21ebaa7aadbde560e6b63314306e9c90a63bd1eca9d89da1c86491aecb0a0999
     # https://github.com/buildpacks-community/kpack-cli/releases/download/v0.13.1/kp-windows-amd64-0.13.1.exe
     windows-amd64: sha256:07964d1afee292639c06a49424b1ee9f581cca919edd57956b715c56f8a34c83
+  '0.17.1':
+    # https://github.com/buildpacks-community/kpack-cli/releases/download/v0.17.1/kp-darwin-amd64-0.17.1
+    darwin-amd64: sha256:a0064089427d13e5ea40719a14ce9750154925d757eea71a2e6129b1df48daca
+    # https://github.com/buildpacks-community/kpack-cli/releases/download/v0.17.1/kp-darwin-arm64-0.17.1
+    darwin-arm64: sha256:10d7724c3ff667e1e68880c9831075cb6fe0ae6b9d295d8f325c2e270034480b
+    # https://github.com/buildpacks-community/kpack-cli/releases/download/v0.17.1/kp-linux-amd64-0.17.1
+    linux-amd64: sha256:dd679737293724e9034b5aa5416202c77fe2614f16af2fe5833be9ecd521419d
+    # https://github.com/buildpacks-community/kpack-cli/releases/download/v0.17.1/kp-linux-arm64-0.17.1
+    linux-arm64: sha256:891173053d44b09a0cb8288e5910fd766b0c2fdb3873e77bf686dfd62364fc81
+    # https://github.com/buildpacks-community/kpack-cli/releases/download/v0.17.1/kp-windows-amd64-0.17.1.exe
+    windows-amd64: sha256:7529bdf565badec8d354d8de1e65292d5426b18f0185b8cfb5ea701fc99b719f
+  '0.17.2':
+    # https://github.com/buildpacks-community/kpack-cli/releases/download/v0.17.2/kp-darwin-amd64-0.17.2
+    darwin-amd64: sha256:0c126b5516a0b6897398ea0a68eb033a0f0788f52699c32f68534d1602849460
+    # https://github.com/buildpacks-community/kpack-cli/releases/download/v0.17.2/kp-darwin-arm64-0.17.2
+    darwin-arm64: sha256:42a81334764ad0240f3fcf2fa4a8331dc0a2d1049cc47ba25f898e6a2a06d79a
+    # https://github.com/buildpacks-community/kpack-cli/releases/download/v0.17.2/kp-linux-amd64-0.17.2
+    linux-amd64: sha256:a565504a8ef610b16da7bbb8605f5e07bbc8518d3c7e001d56ed00020b7a077e
+    # https://github.com/buildpacks-community/kpack-cli/releases/download/v0.17.2/kp-linux-arm64-0.17.2
+    linux-arm64: sha256:87e4d3981dff59d97212557cc1692cde39179cda067b7cd0e7ba498aca79b705
+    # https://github.com/buildpacks-community/kpack-cli/releases/download/v0.17.2/kp-windows-amd64-0.17.2.exe
+    windows-amd64: sha256:899846e37250047a1cd53368df77b3bda82fe48b361dd3efbbe1306938832aae
